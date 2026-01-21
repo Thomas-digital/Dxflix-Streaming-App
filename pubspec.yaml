@@ -1,0 +1,64 @@
+name: dxflix
+description: "A new Flutter project."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- NETWORK & API ---
+  http: ^1.2.0
+  dio: ^5.4.0
+  url_launcher: ^6.3.0
+
+  # --- STORAGE ---
+  path_provider: ^2.1.2
+  shared_preferences: ^2.2.0
+
+  # --- MEDIA PLAYERS ---
+  video_player: ^2.8.0
+  chewie: ^1.7.0
+  just_audio: ^0.9.36
+
+  # --- UI WIDGETS ---
+  cupertino_icons: ^1.0.6
+  carousel_slider: ^5.0.0
+
+  # --- CASTING ---
+  cast: ^2.1.0
+
+  # --- DOWNLOADER (Fixed Indentation) ---
+  flutter_downloader: ^1.11.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+# --- CRITICAL FIX FOR CASTING CRASH ---
+dependency_overrides:
+  bonsoir: ^5.0.4
+  bonsoir_platform_interface: ^5.0.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/videos/intro.mp4
+    # - assets/icon.png
+
+# --- APP ICON CONFIGURATION ---
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon.png"
+  min_sdk_android: 21
+  # NEW: Force the background to be Black/Dark
+  adaptive_icon_background: "#18051E"
+  adaptive_icon_foreground: "assets/icon.png"
